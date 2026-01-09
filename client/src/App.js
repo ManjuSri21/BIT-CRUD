@@ -96,7 +96,7 @@ async function remove(_id) {
   <div className='container'>    {/* BootStrap Features*/}
     <div className='row justify-content-center'>
       <div className='col-md-6'>
-        <h1>BIT Students - Add Student</h1>
+        <h1>Student Management System</h1>
         <hr/>
         <form onSubmit={addStudent}>
           <input type='text' className='form-control mb-3' placeholder='Enter name' value={form.name} onChange={(e) => setForm({...form, name:e.target.value})} required/>  {/* 'e' is passing an event in onchange */}
